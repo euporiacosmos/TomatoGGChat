@@ -214,6 +214,7 @@ void CLlmEngine::Run(std::vector<ChatMsg> msgs, HWND hwnd, int maxNew)
 {
     const std::string prompt = ApplyTemplate(msgs);
     llama_sampler_reset(m_smpl);
+    llama_kv_cache_clear(m_ctx);
 
     int n = -llama_tokenize(m_vocab, prompt.c_str(), (int)prompt.size(), nullptr, 0, true, true);
     if (n <= 0) {

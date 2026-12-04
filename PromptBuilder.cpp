@@ -9,14 +9,14 @@ namespace {
     // WN8 의 널리 쓰이는 구간표. (WNX 는 공식 구간표를 확인하기 전까지 등급을 붙이지 않는다.)
     const char* Wn8Grade(double w)
     {
-        if (w < 300)  return "매우 나쁨";
-        if (w < 450)  return "나쁨";
-        if (w < 650)  return "평균 이하";
-        if (w < 900)  return "평균";
-        if (w < 1200) return "평균 이상";
-        if (w < 1600) return "좋음";
-        if (w < 2000) return "매우 좋음";
-        if (w < 2450) return "훌륭함";
+        if (w < 300)  return "처참";
+        if (w < 450)  return "매우 나쁨";
+        if (w < 650)  return "나쁨";
+        if (w < 900)  return "평균 이하";
+        if (w < 1200) return "평균";
+        if (w < 1600) return "평균 이상";
+        if (w < 2000) return "좋음";
+        if (w < 2450) return "매우 좋음";
         if (w < 2900) return "유니컴";
         return "슈퍼 유니컴";
     }
